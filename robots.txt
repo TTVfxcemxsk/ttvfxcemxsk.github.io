@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ttvfxcemxsk.github.io/sitemap.xml
